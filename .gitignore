@@ -1,0 +1,6 @@
+.env
+*.session
+data.json
+keywords.json
+__pycache__/
+.claude/
